@@ -7,7 +7,9 @@ trigger:
 - 3310
 
 pool:
-  vmImage: ubuntu-latest
+  name: Default
+  demands:
+    - vmforkn
 
 steps:
 - script: echo Hello, world!
