@@ -7,7 +7,7 @@ trigger:
 - 3310
 
 pool:
-  name: Default
+    vmImage: windows-latest
 
 steps:
 - script: echo Hello, world!
